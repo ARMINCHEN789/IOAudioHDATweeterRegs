@@ -8,8 +8,15 @@ The fix is gated to that exact vendor/subsystem ID. It adds no codec ID, no `alc
 
 | File | What it is |
 | :--- | :--- |
-| `IOAudioHDA-1.0.12-ALC285-GU603ZM-source.zip` | Full, buildable IOAudioHDA 1.0.12 source tree with the ALC285 fix applied. Double-click `build.tool` to rebuild the kext. |
+| `IOAudioHDA-1.0.13-cn-default-source.zip` | Full, buildable IOAudioHDA 1.0.13 source tree: the ALC285 four-speaker fix plus Simplified-Chinese device names by default. Double-click `build.tool` to rebuild the kext. |
 | `ALC285-GU603ZM-NOTE.md` | Short English technical note: problem, root cause, the fix, verification, and a section for the upstream maintainer. |
+
+## Device names in Chinese
+
+This build names the outputs and inputs in **Simplified Chinese** by default (`内建扬声器`,
+`内建麦克风`, ...), so the Sound settings show Chinese without touching the boot arguments.
+The Chinese words were already built into the driver — only the default language was English.
+The `iahda-lang=xx` boot argument still overrides it (`iahda-lang=en` restores English).
 
 ## The fix in one line
 
